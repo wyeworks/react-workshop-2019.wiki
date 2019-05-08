@@ -31,11 +31,13 @@ class Board extends Component {
 
   // ####### Agregar: COMIENZO bloque
   componentDidMount() {
-    fetch(`/boards/${this.boardId}`).then(res => res.json()).then((board) => {
-      this.setState({
-        name: board.name,
-        lists: board.lists
-      });
+    fetch(`/boards/${this.boardId}`)
+      .then(res => res.json())
+      .then((board) => {
+        this.setState({
+          name: board.name,
+          lists: board.lists
+        });
     });
   }
   // ####### Agregar: FIN bloque
