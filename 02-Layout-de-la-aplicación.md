@@ -11,13 +11,10 @@ class App extends Component {
   render() {
     return (
       <div className="App-container">
-        <div className="App-header">
-          <a className="App-header-logo">
-            <span className="App-header-logo-default"></span>
-          </a>
-        </div>
-        <div className="App-content">
-        </div>
+        <header>
+        </header>
+        <main>
+        </main>
       </div>
     );
   }
@@ -30,7 +27,7 @@ export default App;
 
 ### Agregamos estilos CSS
 
-Vamos a ponerle un poco de color a nuestra aplicación agregando código CSS propio. Debemos reemplazar el código del archivo `src/index.css` con los estilos de nuestra aplicación. Los pueden encontrar [aquí](https://gist.githubusercontent.com/acostami/e7aa33d3e50d957d2dea4640c1ddb58e/raw/9883f968092311d1d84af001be18f5c066255887/index.css).
+Vamos a ponerle un poco de color a nuestra aplicación agregando código CSS propio. Debemos reemplazar el código del archivo `src/index.css` con los estilos de nuestra aplicación, ubicados en el escritorio de la máquina virtual.
 
 Si todo funciona según lo esperado, visitando nuevamente `http://localhost:3000` deberíamos poder ver lo siguiente: 
 
