@@ -51,7 +51,9 @@ function App() {
         <main>
           <Switch>
             <Route exact path='/' component={Boards} />
+            // ####### Agregar: COMIENZO bloque
             <Route path='/boards/:boardId' component={Board} />
+            // ####### Agregar: FIN bloque
           </Switch>
         </main>
       </div>
