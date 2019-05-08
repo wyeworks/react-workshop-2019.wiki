@@ -10,16 +10,18 @@ yarn add --dev react-router-dom
 
 Editamos `src/App.js`, importando los módulos del router que precisaremos de aquí en más:
 
-```diff
+```jsx
   import React, { Component } from 'react';
   import Boards from './components/Boards';
-+ import { BrowserRouter, Route, Link } from 'react-router-dom';
+  import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
 ``` 
 
 Agregamos el componente `BrowserRouter`:
 
-```diff
-+ <BrowserRouter>
+```jsx
+// ######## Agregar: COMIENZO bloque
+  <BrowserRouter>
+// ######## Agregar: FIN bloque
     <div className="App-container">
       <div className="App-header">
         <a className="App-header-logo">
@@ -30,61 +32,78 @@ Agregamos el componente `BrowserRouter`:
         <Boards/>
       </div>
     </div>
-+ </BrowserRouter>
+// ######## Agregar: COMIENZO bloque
+  </BrowserRouter>
+// ######## Agregar: FIN bloque
 ```
 
 Agregamos la ruta principal para renderizar el componente Boards:
 
-```diff
+```jsx
 <BrowserRouter>
   <div className="App-container">
-    <div className="App-header">
-      <a className="App-header-logo">
-        <span className="App-header-logo-default"></span>
+    <header>
+      <a>
+        <span className="logo" />
       </a>
-    </div>
-    <div className="App-content">
-+      <Route exact path='/' component={Boards}/>
--      <Boards/>
-    </div>
+    </header>
+    <main>
+// ######## Agregar: COMIENZO bloque
+     <Switch>
+       <Route exact path='/' component={Boards}/>
+     </Switch>
+// ######## Agregar: FIN bloque
+// ######## Quitar: COMIENZO bloque
+     <Boards/>
+// ######## Quitar: FIN bloque
+    </main>
   </div>
 </BrowserRouter>
 ```
  
 Utilizamos el componente `Link`:
 
-```diff
-- <a className="App-header-logo">
-+ <Link className="App-header-logo" to="/">
-    <span className="App-header-logo-default"></span>
-- </a>
-+ </Link>
+```jsx
+    <header>
+// ######## Quitar: COMIENZO bloque
+      <a>
+        <span className="logo" />
+      </a>
+// ######## Quitar: FIN bloque
+// ######## Agregar: COMIENZO bloque
+      <Link to="/">
+        <span className="logo" />
+      </Link>
+// ######## Agregar: FIN bloque
+    </header>
 ```
 
 ** OBS: `src/App.js` debería verse finalmente así:
 
 ```jsx
-import React, { Component } from 'react';
+import React from 'react';
 import Boards from './components/Boards';
-import { BrowserRouter, Route, Link } from 'react-router-dom';
+import Board from './components/Board';
+import NewBoard from './components/NewBoard';
+import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
 
-class App extends Component {
-  render() {
-    return (
-      <BrowserRouter>
-        <div className="App-container">
-          <div className="App-header">
-            <Link className="App-header-logo" to="/">
-              <span className="App-header-logo-default"></span>
-            </Link>
-          </div>
-          <div className="App-content">
-            <Route exact path='/' component={Boards}/>
-          </div>
-        </div>
-      </BrowserRouter>
-    );
-  }
+function App() {
+  return (
+    <BrowserRouter>
+      <div className="App-container">
+        <header>
+          <Link to="/">
+            <span className="logo" />
+          </Link>
+        </header>
+        <main>
+          <Switch>
+            <Route exact path='/' component={Boards} />
+          </Switch>
+        </main>
+      </div>
+    </BrowserRouter>
+  );
 }
 
 export default App;
@@ -99,7 +118,7 @@ git commit -m "Navegacion"
 
 ***
 
-[Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2018/wiki/06-Vista-de-un-board)
+[Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06-Vista-de-un-board)
 
 ```bash
 # Agregar el remote si no se hizo antes
