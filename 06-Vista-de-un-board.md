@@ -97,7 +97,7 @@ Para finalizar, linkeamos hacia la vista del board:
 
 Si ahora visitamos nuestra aplicación, e intentamos visitar un board en particular (haciendo click sobre él), el resultado debería ser el siguiente:
 
-![boards-view](https://i.imgur.com/TTexmLB.png)
+![boards-view]()
  
 Ahí se debería observar `BoardId:` seguido del id de dicho board
 
