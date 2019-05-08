@@ -49,17 +49,18 @@ class Board extends Component {
 
 Sustituímos el nombre del board utilizando el estado que seteamos previamente a partir de la API
 
-```diff
+```jsx
   render() {
     return (
       <div className="Board">
-        <div className="Board-content">
-          <div className="Board-header">
-            <span className="Board-header-btn">
--             BoardId: {this.props.match.params.boardId}
-+             {this.state.name}
-            </span>
-          </div>
+        <header>
+          <h1>
+          // ####### Agregar: COMIENZO bloque
+            BoardId: {this.props.match.params.boardId}
+          // ####### Por:
+            {this.state.name}
+          </h1>
+        </header>
 ```
 
 ## Agregamos el componente ListTile
@@ -71,32 +72,26 @@ import React, { Component } from 'react';
 
 class ListTile extends Component {
   render() {
-    return (
-      <div className="ListTile">
-        <div className="ListTile-content">
-          <div className="ListTile-header">
-            <div className="ListTile-header-title">
-              {this.props.name}
-            </div>
-          </div>
-          <div className="ListTile-cards">
-            {
-              this.props.cards.map((card) => {
-                return (
-                  <div className="CardTile" key={card.id}>
-                    <div className="CardTile-details">
-                      <span className="CardTile-title">{card.text}</span>
-                    </div>
-                  </div>
-                )
-              })
-            }
-            <a className="ListTile-add-card">Add a card…</a>
-          </div>
-        </div>
+    <div className="ListTile">
+      <div className="ListTile-content">
+        <h2>
+          {this.props.name}
+        </h2>
+        <ol>
+          {
+            this.state.cards.map((card) => {
+              return (
+                <li key={card.id}>
+                  {card.text}
+                </li>
+              )
+            })
+          }
+        </ol>
+        <a>Add a card…</a>
       </div>
-    );
-  }
+    </div>
+  );
 }
 
 export default ListTile;
