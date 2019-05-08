@@ -101,9 +101,10 @@ export default ListTile;
 
 Editamos el archivo `src/components/Board.js`, invocando el componente. Para esto, primero debemos importarlo:
 
-```diff
+```jsx
   import React, { Component } from 'react';
-+ import ListTile from './ListTile';
+  // Agregar linea:
+  import ListTile from './ListTile';
 ```
 
 Y luego, lo invocamos, pasándole el nombre de cada board en particular:
