@@ -33,7 +33,6 @@ rails --version
     * a. [Agregar el componente ListTile](https://github.com/wyeworks/react-workshop-2019/wiki/07-Agregar-el-componente-ListTile)
     * b. [Formulario de creación de cards](https://github.com/wyeworks/react-workshop-2019/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
     * c. [Guardar la card](https://github.com/wyeworks/react-workshop-2019/wiki/07.c-Guardar-la-card)
-8. [Creación de listas](https://github.com/wyeworks/react-workshop-2019/wiki/08-Creaci%C3%B3n-de-listas)
 
 [Desafío](https://github.com/wyeworks/react-workshop-2019/wiki/Desaf%C3%ADos)
 
