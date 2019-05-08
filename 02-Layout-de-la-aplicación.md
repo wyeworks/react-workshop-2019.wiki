@@ -45,7 +45,7 @@ git commit -m "Layout principal"
 
 ***
 
-[Siguiente: 3.a Listado de boards](https://github.com/wyeworks/react-workshop-2018/wiki/03.a-Listado-de-boards)
+[Siguiente: 3.a Listado de boards](https://github.com/wyeworks/react-workshop-2019/wiki/03.a-Listado-de-boards)
 
 
 ----- 
@@ -54,7 +54,7 @@ Si se necesita "ponerse al día" con los pasos hasta este punto ejecutar los sig
 
 ```bash
 # Agregar el remote si no se hizo antes
-git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git remote add origin https://github.com/wyeworks/react-workshop-2019.git
 git fetch origin
 # Fin paso opcional
 
