@@ -24,9 +24,9 @@ Agregamos el componente `BrowserRouter`:
 // ######## Agregar: FIN bloque
     <div className="App-container">
       <header>
-        <Link to="/">
+        <a>
           <span className="logo" />
-        </Link>
+        </a>
       </header>
       <main>
         <Boards />
