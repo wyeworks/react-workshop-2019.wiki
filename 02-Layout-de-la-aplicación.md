@@ -12,6 +12,9 @@ class App extends Component {
     return (
       <div className="App-container">
         <header>
+          <a>
+            <span className="logo" />
+          </a>
         </header>
         <main>
         </main>
