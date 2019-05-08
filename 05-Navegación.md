@@ -23,14 +23,14 @@ Agregamos el componente `BrowserRouter`:
   <BrowserRouter>
 // ######## Agregar: FIN bloque
     <div className="App-container">
-      <div className="App-header">
-        <a className="App-header-logo">
-          <span className="App-header-logo-default"></span>
-        </a>
-      </div>
-      <div className="App-content">
-        <Boards/>
-      </div>
+      <header>
+        <Link to="/">
+          <span className="logo" />
+        </Link>
+      </header>
+      <main>
+        <Boards />
+      </main>
     </div>
 // ######## Agregar: COMIENZO bloque
   </BrowserRouter>
