@@ -114,31 +114,28 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
   render() {
     return (
       <div className="Board">
-        <div className="Board-content">
-          <div className="Board-header">
-            <span className="Board-header-btn">
-              {this.state.name}
-            </span>
-          </div>
-
-          // ####### Agregar: COMIENZO bloque
-
-          <div className="Board-canvas">
-            <div className="Board-canvas-content">
-              {
-                this.state.lists.map((list) => {
-                  return <ListTile key={list.id} id={list.id} name={list.name} boardId={this.boardId} cards={list.cards}/>
-                })
-              }
-              <div className="NewList">
-                <a className="NewList-placeholder">Add a list…</a>
-              </div>
-            </div>
-          </div>
-
-          // ####### Agregar: FIN bloque
-
-        </div>
+        <header>
+          <h1>
+            {this.state.name}
+          </h1>
+        </header>
+        // ####### Agregar: COMIENZO bloque
+        <ul>
+          {
+            this.state.lists.map((list) => {
+              return (
+                <ListTile
+                  key={list.id}
+                  id={list.id}
+                  name={list.name}
+                  boardId={this.boardId}
+                  cards={list.cards}
+                />
+              );
+            })
+          }
+        </ul>
+        // ####### Agregar: FIN bloque
       </div>
     );
   }
