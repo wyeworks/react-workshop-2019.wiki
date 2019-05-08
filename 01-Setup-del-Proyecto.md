@@ -43,4 +43,4 @@ git add .
 git commit -m "Setup del proyecto"
 ```
 
-[Siguiente: 2. Layout de la aplicación](https://github.com/wyeworks/react-workshop-2018/wiki/02-Layout-de-la-aplicaci%C3%B3n)
+[Siguiente: 2. Layout de la aplicación](https://github.com/wyeworks/react-workshop-2019/wiki/02-Layout-de-la-aplicaci%C3%B3n)
