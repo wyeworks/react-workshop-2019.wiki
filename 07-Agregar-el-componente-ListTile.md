@@ -156,7 +156,7 @@ git commit -m "Agregamos el componente ListTile"
 
 ```bash
 # Agregar el remote si no se hizo antes
-git remote add origin https://github.com/wyeworks/react-workshop-2018.git
+git remote add origin https://github.com/wyeworks/react-workshop-2019.git
 git fetch origin
 # Fin paso opcional
 
