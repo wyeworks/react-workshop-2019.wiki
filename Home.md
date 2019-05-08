@@ -5,7 +5,7 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 ## Requisitos
 
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-- Editor de código con soporte para Ruby/HTML/CSS/JS (puede ser [VS Code](https://code.visualstudio.com/), [Sublime](https://www.sublimetext.com/) o [Atom](https://atom.io/)).
+- Editor de código con soporte para Ruby/HTML/CSS/JS ([VS Code](https://code.visualstudio.com/)).
 
 Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop.
 
