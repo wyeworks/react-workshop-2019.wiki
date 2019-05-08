@@ -83,8 +83,6 @@ Utilizamos el componente `Link`:
 ```jsx
 import React from 'react';
 import Boards from './components/Boards';
-import Board from './components/Board';
-import NewBoard from './components/NewBoard';
 import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
 
 function App() {
