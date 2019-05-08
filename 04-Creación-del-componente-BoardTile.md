@@ -32,9 +32,11 @@ export default BoardTile;
 
 Editamos el archivo `src/components/Boards.js` importando el nuevo componente, para ello agregamos la siguiente línea: 
 
-```diff
-  import React, { Component } from 'react';
-+ import BoardTile from './BoardTile';
+```jsx
+import React, { Component } from 'react';
+// ######## Agregar: AGREGAR bloque
+import BoardTile from './BoardTile';
+// ######## Agregar: FIN bloque
 ```
 
 Y luego, lo invocamos, pasándole el nombre de cada board en particular:
@@ -49,14 +51,9 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 
       // ######## Quitar: COMIENZO bloque
       return (
-        <li className="BoardTile" key={board.id}>
-          <a className="BoardTile-link">
-            <span className="BoardTile-fade"></span>
-            <span className="BoardTile-details">
-              <span className="BoardTile-details-name">
-                {board.name}
-              </span>
-            </span>
+        <li className="BoardTile">
+          <a>
+            {board.name}
           </a>
         </li>
       )
@@ -64,8 +61,8 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 
     })
   }
-  <li className="NewBoardLink">
-    <a className="NewBoardLink-link">
+  <li>
+    <a className="NewBoardLink">
       Create new board…
     </a>
   </li>
