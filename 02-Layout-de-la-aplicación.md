@@ -27,7 +27,7 @@ export default App;
 
 ### Agregamos estilos CSS
 
-Vamos a ponerle un poco de color a nuestra aplicación agregando código CSS propio. Debemos reemplazar el código del archivo `src/index.css` con los estilos de nuestra aplicación, ubicados en el escritorio de la máquina virtual.
+Vamos a ponerle un poco de color a nuestra aplicación agregando código CSS propio. Debemos reemplazar el código del archivo `src/index.css` con los estilos de nuestra aplicación, ubicados en el escritorio de la máquina virtual y [aquí].(https://gist.githubusercontent.com/mateosuburu/10333c157632f1c0f7395113e2988b5c/raw/243d8625d4a04adb6036d6460bbb8ddc380cadb6/index.css).
 
 Si todo funciona según lo esperado, visitando nuevamente `http://localhost:3000` deberíamos poder ver lo siguiente: 
 
