@@ -4,7 +4,7 @@ Comenzemos por ver como está conformada nuestra aplicación actualmente:
 
 ![listado de boards](https://i.imgur.com/OV6aXN8.png)
 
-Se puede ver como cada board es simplemente un `<li>` en nuestro HTML. En este paso, nos dedicaremos a crear un nuevo componente que englobe a cada board. Al final del paso se adjunta una imágen con el resultado final.
+Se puede ver como cada board es simplemente un `<li>` en nuestro HTML. En este paso, nos dedicaremos a crear un nuevo componente que englobe a cada board. Al final del paso se adjunta una imagen con el resultado final.
 
 ## Creamos el componente BoardTile
 
