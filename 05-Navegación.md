@@ -13,6 +13,7 @@ Editamos `src/App.js`, importando los módulos del router que precisaremos de aq
 ```jsx
   import React, { Component } from 'react';
   import Boards from './components/Boards';
+  // Agregar la siguiente línea 
   import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
 ``` 
 
