@@ -82,27 +82,28 @@ Utilizamos el componente `Link`:
 ** OBS: `src/App.js` debería verse finalmente así:
 
 ```jsx
-import React from 'react';
+import React, { Component } from 'react';
 import Boards from './components/Boards';
 import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
-
-function App() {
-  return (
-    <BrowserRouter>
-      <div className="App-container">
-        <header>
-          <Link to="/">
-            <span className="logo" />
-          </Link>
-        </header>
-        <main>
-          <Switch>
-            <Route exact path='/' component={Boards} />
-          </Switch>
-        </main>
-      </div>
-    </BrowserRouter>
-  );
+class App extends Component {
+  render() {
+    return (
+      <BrowserRouter>
+        <div className="App-container">
+          <header>
+            <Link to="/">
+              <span className="logo" />
+            </Link>
+          </header>
+          <main>
+            <Switch>
+              <Route exact path='/' component={Boards}/>
+            </Switch>
+          </main>
+        </div>
+      </BrowserRouter>
+    );
+  }
 }
 
 export default App;
