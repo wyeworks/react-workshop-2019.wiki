@@ -72,26 +72,28 @@ import React, { Component } from 'react';
 
 class ListTile extends Component {
   render() {
-    <div className="ListTile">
-      <div className="ListTile-content">
-        <h2>
-          {this.props.name}
-        </h2>
-        <ol>
-          {
-            this.state.cards.map((card) => {
-              return (
-                <li key={card.id}>
-                  {card.text}
-                </li>
-              )
-            })
-          }
-        </ol>
-        <a>Add a card…</a>
+    return (
+      <div className="ListTile">
+        <div className="ListTile-content">
+          <h2>
+            {this.props.name}
+          </h2>
+          <ol>
+            {
+              this.state.cards.map((card) => {
+                return (
+                  <li key={card.id}>
+                    {card.text}
+                  </li>
+                )
+              })
+            }
+          </ol>
+          <a>Add a card…</a>
+        </div>
       </div>
-    </div>
-  );
+    );
+  }
 }
 
 export default ListTile;
