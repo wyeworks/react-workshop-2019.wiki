@@ -7,16 +7,9 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Editor de código con soporte para Ruby/HTML/CSS/JS ([VS Code](https://code.visualstudio.com/)).
 
-Tenemos una máquina virtual donde ya están preinstaladas todas las herramientas necesarias para poder realizar el workshop.
-
-Esta máquina contiene todas las herramientas necesarias para trabajar en el workshop.
+Tenemos una máquina virtual donde ya están instaladas todas las herramientas necesarias para poder realizar el workshop.
 
 Para iniciar esta máquina virtual simplemente hay que darle *Start* desde VirtualBox.
-Una vez que haya booteado se corre el siguiente comando desde la terminal que nos indicará la versión de Rails instalada (5.2.3):
-
-```bash
-rails --version
-```
 
 ## Lista de pasos del workshop
 
