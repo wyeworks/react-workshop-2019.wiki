@@ -82,15 +82,14 @@ Para finalizar, linkeamos hacia la vista del board:
       <li className="BoardTile">
         // ####### Quitar: COMIENZO bloque
         <a>
+          {this.props.name}
+        </a>
         // ####### Quitar: FIN bloque
         // ####### Agregar: COMIENZO bloque
         <Link to={`/boards/${this.props.id}`}>
           {this.props.name}
         </Link>
         // ####### Agregar: FIN bloque
-        // ####### Quitar: COMIENZO bloque
-        </a>
-        // ####### Quitar: COMIENZO bloque
       </li>
     );
   }
