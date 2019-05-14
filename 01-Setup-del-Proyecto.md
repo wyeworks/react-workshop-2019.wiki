@@ -33,6 +33,7 @@ git config --global user.name "Your Name"
 Luego, podemos crear un nuevo repositorio git para nuestra aplicación.
 
 ```
+cd wye-trello
 git init
 ```
 
