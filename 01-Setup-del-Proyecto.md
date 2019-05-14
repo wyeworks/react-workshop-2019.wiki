@@ -30,18 +30,12 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-Luego, podemos crear un nuevo repositorio git para nuestra aplicación.
+`create-react-app` ya crea el repositorio `git` para la aplicación y le añade en un commit inicial todo lo necesario. Para chequear esto, podemos ejecutar
 
 ```
 cd wye-trello
-git init
+git log
 ```
-
-Ahora podemos crear nuestro primer commit
-
-```
-git add .
-git commit -m "Setup del proyecto"
-```
+Viendo así un commit con texto `Initial commit from Create React App`. 
 
 [Siguiente: 2. Layout de la aplicación](https://github.com/wyeworks/react-workshop-2019/wiki/02-Layout-de-la-aplicaci%C3%B3n)
