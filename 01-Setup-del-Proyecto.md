@@ -17,7 +17,7 @@ En la terminal donde corrimos el comando `yarn start`, podemos parar este proces
 
 ***
 
-### Nuestro primer commit en Git
+### Configurando Git
 
 Usaremos Git para ir gestionando los cambios en el proyecto, haciendo commits individuales después de cada paso en el workshop. Antes de empezar a usarlo debemos configurarlo usando un nombre y cuenta de correo.
 
