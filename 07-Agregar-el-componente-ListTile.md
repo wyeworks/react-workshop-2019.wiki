@@ -89,7 +89,7 @@ class ListTile extends Component {
               })
             }
           </ol>
-          <a>Add a card…</a>
+          <div>Add a card…</div>
         </div>
       </div>
     );
