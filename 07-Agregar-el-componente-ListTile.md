@@ -55,7 +55,7 @@ Sustituímos el nombre del board utilizando el estado que seteamos previamente a
       <div className="Board">
         <header>
           <h1>
-          // ####### Agregar: COMIENZO bloque
+          // ####### Sustituir:
             BoardId: {this.props.match.params.boardId}
           // ####### Por:
             {this.state.name}
@@ -152,7 +152,7 @@ git add -A
 git commit -m "Agregamos el componente ListTile"
 ```
 
-[Siguiente: 7.b Agregar formulario de creación de cards](https://github.com/wyeworks/react-workshop-2018/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
+[Siguiente: 7.b Agregar formulario de creación de cards](https://github.com/wyeworks/react-workshop-2019/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
 
 ```bash
 # Agregar el remote si no se hizo antes
