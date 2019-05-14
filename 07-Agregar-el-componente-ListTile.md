@@ -80,7 +80,7 @@ class ListTile extends Component {
           </h2>
           <ol>
             {
-              this.state.cards.map((card) => {
+              this.props.cards.map((card) => {
                 return (
                   <li key={card.id}>
                     {card.text}
