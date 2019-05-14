@@ -56,7 +56,7 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
             {board.name}
           </a>
         </li>
-      )
+      );
       // ######## Quitar: FIN bloque
 
     })
