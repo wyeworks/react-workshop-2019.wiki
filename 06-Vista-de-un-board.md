@@ -14,6 +14,7 @@ class Board extends Component {
             BoardId: {this.props.match.params.boardId}
           </h1>
         </header>
+      </div>
     );
   }
 }
