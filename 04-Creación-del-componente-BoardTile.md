@@ -93,5 +93,5 @@ git remote add origin https://github.com/wyeworks/react-workshop-2018.git
 git fetch origin
 # Fin paso opcional
 
-git reset --hard 7898b8f
+git reset --hard 792f2fe
 ```
