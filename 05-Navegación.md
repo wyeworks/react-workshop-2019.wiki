@@ -11,7 +11,7 @@ yarn add --dev react-router-dom
 Editamos `src/App.js`, importando los módulos del router que precisaremos de aquí en más:
 
 ```jsx
-  import React, { Component } from 'react';
+  import React from 'react';
   import Boards from './components/Boards';
   // Agregar la siguiente línea 
   import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
@@ -82,28 +82,27 @@ Utilizamos el componente `Link`:
 ** OBS: `src/App.js` debería verse finalmente así:
 
 ```jsx
-import React, { Component } from 'react';
+import React from 'react';
 import Boards from './components/Boards';
 import { BrowserRouter, Route, Link, Switch } from 'react-router-dom';
-class App extends Component {
-  render() {
-    return (
-      <BrowserRouter>
-        <div className="App-container">
-          <header>
-            <Link to="/">
-              <span className="logo" />
-            </Link>
-          </header>
-          <main>
-            <Switch>
-              <Route exact path='/' component={Boards}/>
-            </Switch>
-          </main>
-        </div>
-      </BrowserRouter>
-    );
-  }
+
+function App() {
+  return (
+    <BrowserRouter>
+      <div className="App-container">
+        <header>
+          <Link to="/">
+            <span className="logo" />
+          </Link>
+        </header>
+        <main>
+          <Switch>
+            <Route exact path='/' component={Boards}/>
+          </Switch>
+        </main>
+      </div>
+    </BrowserRouter>
+  );
 }
 
 export default App;
