@@ -29,7 +29,7 @@ Tenemos el nuevo componente Board. Ahora definiremos una ruta para renderizarlo.
 Editamos el archivo `src/App.js` de la siguiente manera:
 
 ```jsx
-  import React, { Component } from 'react';
+  import React from 'react';
   import Boards from './components/Boards';
   // ####### Agregar: COMIENZO bloque
   import Board from './components/Board';
