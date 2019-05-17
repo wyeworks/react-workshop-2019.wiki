@@ -117,7 +117,7 @@ git commit -m "Navegacion"
 
 ***
 
-[Siguiente: 6. Vista de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06-Vista-de-un-board)
+[Siguiente: 6.a Vista de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06.a-Vista-de-un-board)
 
 ```bash
 # Agregar el remote si no se hizo antes
