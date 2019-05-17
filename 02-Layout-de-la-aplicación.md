@@ -7,20 +7,18 @@ Editamos el archivo `src/App.js` para que se vea de la siguiente manera:
 ```jsx
 import React, { Component } from 'react';
 
-class App extends Component {
-  render() {
-    return (
-      <div className="App-container">
-        <header>
-          <a>
-            <span className="logo" />
-          </a>
-        </header>
-        <main>
-        </main>
-      </div>
-    );
-  }
+function App() {
+  return (
+    <div className="App-container">
+      <header>
+        <a>
+          <span className="logo" />
+        </a>
+      </header>
+      <main>
+      </main>
+    </div>
+  );
 }
 
 export default App;
