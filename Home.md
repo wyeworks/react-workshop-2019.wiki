@@ -21,11 +21,13 @@ Para iniciar esta máquina virtual simplemente hay que darle *Start* desde Virtu
 
 4. [Creación del componente BoardTile](https://github.com/wyeworks/react-workshop-2019/wiki/04-Creaci%C3%B3n-del-componente-BoardTile)
 5.  [Navegación](https://github.com/wyeworks/react-workshop-2019/wiki/05-Navegaci%C3%B3n)
-6.  [Vista de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06-Vista-de-un-board)
-7.
-    * a. [Agregar el componente ListTile](https://github.com/wyeworks/react-workshop-2019/wiki/07-Agregar-el-componente-ListTile)
-    * b. [Formulario de creación de cards](https://github.com/wyeworks/react-workshop-2019/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
-    * c. [Guardar la card](https://github.com/wyeworks/react-workshop-2019/wiki/07.c-Guardar-la-card)
+6.  
+    * a. [Vista de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06.a-Vista-de-un-board)
+    * b. [Creación de un Board](https://github.com/wyeworks/react-workshop-2019/wiki/06.b-Creaci%C3%B3n-de-un-Board)
+7.  [Agregar el componente ListTile](https://github.com/wyeworks/react-workshop-2019/wiki/07-Agregar-el-componente-ListTile)
+8.
+    * a. [Formulario de creación de cards](https://github.com/wyeworks/react-workshop-2019/wiki/07.b-Formulario-de-creaci%C3%B3n-de-cards)
+    * b. [Guardar la card](https://github.com/wyeworks/react-workshop-2019/wiki/07.c-Guardar-la-card)
 
 [Desafío](https://github.com/wyeworks/react-workshop-2019/wiki/Desaf%C3%ADos)
 
