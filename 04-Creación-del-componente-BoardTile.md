@@ -45,10 +45,6 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 <ul className="Boards-list-container">
   {
     this.state.boards.map((board) => {
-      // ######## Agregar: COMIENZO bloque
-      return <BoardTile key={board.id} id={board.id} name={board.name} />
-      // ######## Agregar: FIN bloque
-
       // ######## Quitar: COMIENZO bloque
       return (
         <li className="BoardTile">
@@ -59,6 +55,9 @@ Y luego, lo invocamos, pasándole el nombre de cada board en particular:
       );
       // ######## Quitar: FIN bloque
 
+      // ######## Agregar: COMIENZO bloque
+      return <BoardTile key={board.id} id={board.id} name={board.name} />
+      // ######## Agregar: FIN bloque
     })
   }
   <li>
