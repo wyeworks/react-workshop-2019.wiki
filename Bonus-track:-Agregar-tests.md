@@ -4,7 +4,7 @@ Create React App crea por defecto `App.test.js`, con un test básico de `App.js`
 yarn test a
 ```
 
-Vemos que la salida es un error `Network request failed`. Para resolver esto, vamos a necesitar mockear la llamada al backend.
+A continuación se desarrollarán tests más exhaustivos para algunos de los componentes que creamos durante el workshop. Para poder testear correctamente algunas de las funcionalidades, es necesario "simular" las respuestas  que el backend realizaría a nuestros requests al utilizar la app; a esto se lo denomina "mockear".
 
 # Instalamos y configuramos las herramientas necesarias para mockear la llamada al backend
 Las herramientas que vamos a necesitar son `enzyme` y su adapter (`enzyme-adapter-react-16`). Para mockear, una vez que tengamos `enzyme`, solo será necesario crear nuestro propio `fetch` e importarlo en nuestros tests. De esta forma, al momento de testear, se utilizará este y no el que viene por defecto.
@@ -84,12 +84,14 @@ describe('state', () => {
 ```
 
 Ahora, vamos a verificar que se renderizan los componentes correctos. Editamos `src/tests/Boards.test.js` de la siguiente manera:
-```diff
+```jsx
   import React from 'react';
   import Boards from './../components/Boards';
   import '../../tests_setup';
-+ import BoardTile from './../components/BoardTile';
-+ import { MemoryRouter } from 'react-router';
+  // ####### Agregar: COMIENZO bloque
+  import BoardTile from './../components/BoardTile';
+  import { MemoryRouter } from 'react-router';
+  // ####### Agregar: FIN bloque
 ```
 
 Agregamos el test:
@@ -118,15 +120,20 @@ describe('components rendered', () => {
 ```
 
 También vamos a necesitar editar `tests_setup.js`:
-```diff
-
-- import Enzyme, { shallow } from 'enzyme';
-+ import Enzyme, { shallow, mount } from 'enzyme';
+```jsx
+  // ####### Quitar: COMIENZO bloque
+  import Enzyme, { shallow } from 'enzyme';
+  // ####### Quitar: FIN bloque
+  // ####### Agregar: COMIENZO bloque
+  import Enzyme, { shallow, mount } from 'enzyme';
+  // ####### Agregar: FIN bloque
   import Adapter from 'enzyme-adapter-react-16';
  	 
   Enzyme.configure({ adapter: new Adapter() });
   global.shallow = shallow;
-+ global.mount = mount;
+  // ####### Agregar: COMIENZO bloque
+  global.mount = mount;
+  // ####### Agregar: FIN bloque
 
   const boardsFetch = Promise.resolve({
     ...
