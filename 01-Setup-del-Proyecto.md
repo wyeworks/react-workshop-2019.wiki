@@ -17,7 +17,7 @@ En la terminal donde corrimos el comando `yarn start`, podemos parar este proces
 
 ***
 
-### Configurando Git
+### Nuestro primer commit en Git
 
 Usaremos Git para ir gestionando los cambios en el proyecto, haciendo commits individuales después de cada paso en el workshop. Antes de empezar a usarlo debemos configurarlo usando un nombre y cuenta de correo.
 
@@ -30,12 +30,25 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-`create-react-app` ya crea el repositorio `git` para la aplicación y le añade en un commit inicial todo lo necesario. Para chequear esto, podemos ejecutar
+Luego, creaamos un nuevo repositorio git para nuestra aplicación.
 
 ```
-cd wye-trello
+git init
+```
+
+Y finalmente, nuestro primer commit.
+
+```
+git add .
+git commit -m "Setup del proyecto"
+```
+
+Se puede comprobar lo que se hizo ejecutando lo siguiente:
+
+```
 git log
 ```
-Viendo así un commit con texto `Initial commit from Create React App`. 
+
+Y viendo un commit con texto `Setup del proyecto`. 
 
 [Siguiente: 2. Layout de la aplicación](https://github.com/wyeworks/react-workshop-2019/wiki/02-Layout-de-la-aplicaci%C3%B3n)
