@@ -109,7 +109,7 @@ Editamos el archivo `src/components/Board.js`, invocando el componente. Para est
   import ListTile from './ListTile';
 ```
 
-Y luego, lo invocamos, pasándole el nombre de cada board en particular:
+Y luego, lo invocamos, pasándole la id de cada board en particular:
 
 ```jsx
   ...
