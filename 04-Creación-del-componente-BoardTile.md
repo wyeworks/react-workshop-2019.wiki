@@ -42,7 +42,7 @@ import BoardTile from './BoardTile';
 Y luego, lo invocamos, pasándole el nombre de cada board en particular:
 
 ```jsx
-<ul className="Boards-list-container">
+<ul>
   {
     this.state.boards.map((board) => {
       // ######## Quitar: COMIENZO bloque
