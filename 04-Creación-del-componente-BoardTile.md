@@ -1,6 +1,6 @@
 En el paso anterior creamos un componente para mostrar todos los boards. En este paso vamos a extraer a un componente cada uno de ellos.
 
-Comenzemos por ver como está conformada nuestra aplicación actualmente:
+Comencemos por ver como está conformada nuestra aplicación actualmente:
 
 ![listado de boards](https://i.imgur.com/0hAmiOb.png)
 
