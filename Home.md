@@ -31,5 +31,3 @@ Para iniciar esta máquina virtual simplemente hay que darle *Start* desde Virtu
 
 [Desafío](https://github.com/wyeworks/react-workshop-2019/wiki/Desaf%C3%ADos)
 
-[Bonus track: Agregar tests](https://github.com/wyeworks/react-workshop-2019/wiki/Bonus-track:-Agregar-tests)
-
