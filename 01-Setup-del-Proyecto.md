@@ -30,7 +30,7 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-Luego, creaamos un nuevo repositorio git para nuestra aplicación.
+Luego, creamos un nuevo repositorio git para nuestra aplicación.
 
 ```
 git init
